@@ -1,0 +1,127 @@
+
+/* General page design */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to bottom, #f4f8e8, #dcecc5);
+    color: #23452b;
+}
+
+/* Header design */
+header {
+    text-align: center;
+    padding: 30px 20px 10px;
+}
+
+/* Main title */
+h1 {
+    font-size: 52px;
+    margin: 0;
+    color: #2f6b1f;
+    text-shadow: 2px 2px 0 #b7d48b, 4px 4px 8px rgba(0, 0, 0, 0.2);
+    font-weight: bold;
+}
+
+/* Header subtitle */
+header p {
+    font-size: 18px;
+    margin-top: 10px;
+    color: #2c4f28;
+    font-style: italic;
+}
+
+/* Animals section */
+section {
+    text-align: center;
+    padding: 10px 20px 30px;
+}
+
+/* Section title */
+h2 {
+    display: inline-block;
+    background-color: #cfe6a6;
+    color: #1f4d1f;
+    padding: 14px 40px;
+    border-radius: 40px;
+    font-size: 42px;
+    margin: 25px 0 30px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+}
+
+/* Animals grid */
+#animals-container {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 18px;
+    padding: 10px 20px;
+    align-items: start;
+}
+
+/* Animal containers */
+.animals {
+    text-align: center;
+}
+
+/* Animal buttons */
+.animal-button {
+    background: none;
+    border: none;
+    padding: 0;
+    cursor: pointer;
+}
+
+/* Animal images */
+.animals img {
+    width: 100%;
+    height: 135px;
+    object-fit: cover;
+    border-radius: 24px;
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.18);
+}
+
+/* Animal names */
+.animals span {
+    display: block;
+    margin-top: 10px;
+    font-size: 18px;
+    font-weight: bold;
+    color: #1f4d1f;
+}
+
+/* Smooth transition */
+.animal-button img {
+    transition: transform 0.2s;
+}
+
+/* Hover effect */
+.animal-button:hover img {
+    transform: scale(1.08);
+}
+
+/* Click effect */
+.animal-button:active img {
+    transform: scale(0.95);
+}
+
+/* Responsive design - medium screens */
+@media screen and (max-width: 900px) {
+    #animals-container {
+        grid-template-columns: repeat(4, 1fr);
+    }
+}
+
+/* Responsive design - small screens */
+@media screen and (max-width: 600px) {
+    #animals-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    h1 {
+        font-size: 36px;
+    }
+
+    h2 {
+        font-size: 28px;
+        padding: 10px 24px;
+    }
+}
